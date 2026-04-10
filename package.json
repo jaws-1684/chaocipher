@@ -1,0 +1,30 @@
+{
+  "name": "chaocipher",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "sameb1to",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "tsc": "tsc",
+    "test": "jest",
+    "chaocipher": "ts-node src/index.ts",
+    "build": "tsc -b",
+    "lint": "eslint .",
+    "prettier": "npx prettier . --write"
+  },
+  "devDependencies": {
+    "@babel/preset-typescript": "^7.28.5",
+    "@eslint/js": "^10.0.1",
+    "@types/jest": "^30.0.0",
+    "eslint": "^10.1.0",
+    "jest": "^30.3.0",
+    "prettier": "3.8.1",
+    "ts-jest": "^29.4.6",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.57.2",
+    "@stylistic/eslint-plugin": "5.10.0"
+  }
+}
