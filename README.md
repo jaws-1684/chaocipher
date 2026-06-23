@@ -3,7 +3,7 @@
 Chaocipher algorithm implementation in typescript. 
 ## About The Project
 <p align="center">
-  <img height="350" src="https://raw.githubusercontent.com/jaws-1684/chaocipher/refs/heads/images/image_name.png">
+  <img height="350" src="https://raw.githubusercontent.com/jaws-1684/chaocipher/refs/heads/images/demo.gif">
 </p>
 The Chaocipher was invented by J.F.Byrne in 1918 and, although simple by modern cryptographic standards, does not appear to have been broken until the algorithm was finally disclosed by his family in 2010.
 The algorithm is described in this <a href="http://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf">paper</a> by M.Rubin in 2010.
