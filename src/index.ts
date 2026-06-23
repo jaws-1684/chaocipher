@@ -33,10 +33,8 @@ const executeOperation = (operation: Operation, text: string) => {
   switch (operation) {
     case "encode":
       return chaocipher.encode();
-      break;
     case "decode":
       return chaocipher.decode();
-      break;
     default:
       throw new Error(operation + "Operation is not valid!");
   }
@@ -46,7 +44,11 @@ const { operation, text } = parseArguments(process.argv);
 const op = operation;
 
 try {
-  console.log(executeOperation(op, text));
+
+  console.log(
+    `#==========${op}d===============#\n`
+    + executeOperation(op, text) 
+    + "\n#================================#\n");
 } catch (e: unknown) {
   let errorMessage = "Something went wrong: ";
   if (e instanceof Error) {

@@ -1,7 +1,8 @@
 {
   "compilerOptions": {
     "target": "ES6",
-    "outDir": "./build/",
+    "outDir": "./dist/",
+    "rootDir": "./src",
     "module": "commonjs",
     "strict": true,
     "noUnusedLocals": true,
